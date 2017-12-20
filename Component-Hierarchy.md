@@ -18,6 +18,9 @@
     * `GameIndexItem`
 
 ## Reviews
+* `ReviewIndexContainer`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
 
 ## Bonus
 ### Game Search
