@@ -8,7 +8,18 @@
 * `SessionFormContainer`
   * `SessionForm`
 
-## Game Index
-## Game View
+## Game Show Page
+* `GameShowContainer`
+  * `GameShow`
+
 ## Game Shelf
+* `GameIndexContainer`
+  * `GameIndex`
+    * `GameIndexItem`
+
 ## Reviews
+
+##Bonus
+### Game Search
+* `GameSearchIndexContainer`
+  * `GameSearchIndex`
