@@ -19,7 +19,7 @@
 
 ## Reviews
 
-##Bonus
+## Bonus
 ### Game Search
 * `GameSearchIndexContainer`
   * `GameSearchIndex`
