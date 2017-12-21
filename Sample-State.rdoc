@@ -1,0 +1,91 @@
+
+{
+  entities: {
+    games: {
+      1: {
+        id: 1,
+        title: 'The Last of Us',
+        description: 'The Last of Us is an action-adventure survival horror game played from a third-person perspective.',
+        avg_rating: 5,
+        img_url: 'https://upload.wikimedia.org/wikipedia/en/4/46/Video_Game_Cover_-_The_Last_of_Us.jpg',
+      },
+      2: {
+        id: 2,
+        title: 'The Legend of Zelda: Breath of the Wild',
+        description: 'The Legend of Zelda: Breath of the Wild is the nineteenth main installment of The Legend of Zelda series.',
+        avg_rating: 4.9,
+        img_url: 'https://upload.wikimedia.org/wikipedia/en/0/0e/BreathoftheWildFinalCover.jpg',
+      },
+      3: {
+        id: 3,
+        title: 'Resident Evil 7: Biohazard',
+        description: 'Resident Evil 7: Biohazard is a survival horror video game developed and published by Capcom.',
+        avg_rating: 4.0,
+        img_url: 'https://upload.wikimedia.org/wikipedia/en/f/fd/Resident_Evil_7_cover_art.jpg',
+      }
+    },
+    gameshelves: {
+      1: {
+        id: 1,
+        title: 'Played',
+        user_id: 23,
+        game_id: [1, 2],
+      },
+      2: {
+        id: 2,
+        title: 'Currently Playing',
+        user_id: 23,
+        game_id: [3],
+      },
+      3: {
+        id: 3,
+        title: 'Want to Play',
+        user_id: 25,
+        game_id: [2],
+      },
+    },
+    reviews: {
+      1: {
+        id: 6,
+        body: 'I hated it.',
+        user_id: 23,
+        game_id: 3,
+      },
+      2: {
+        id: 10,
+        body: 'This game was addicting.',
+        user_id: 25,
+        game_id: 1,
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: 'mario',
+        email: 'mario@gmail.com',
+      }
+      23: {
+        id: 23,
+        username: 'bowser',
+        email: 'bowser@gmail.com',
+      },
+      25: {
+        id: 25,
+        username: 'princess_peach',
+        email: 'princesspeach@gmail.com',
+      }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ['Incorrect username/password'],
+    commentForm: ['Comment body cannot be blank'],
+    reviewForm: ['Review body cannot be blank']
+  },
+  session: {
+    id: 11,
+    username: 'mario',
+  }
+}
