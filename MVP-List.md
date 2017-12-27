@@ -7,7 +7,8 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 5. Game shelves 
-* Users can view, create, and add games to their game shelves
+* Users can view and create a game shelf
+* Users can add a game to their game shelf
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
@@ -16,7 +17,7 @@
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 7. Play Status (will play, have played, etc.)
+### 7. Play status (will play, have played, etc.)
 * Users can select a play status of whether they've played, will play, or are currently playing a specific game
 * Adequate styling
 * Smooth, bug-free navigation
