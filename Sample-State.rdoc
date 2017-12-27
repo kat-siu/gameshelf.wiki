@@ -69,17 +69,19 @@
         id: 11,
         username: 'mario',
         email: 'mario@gmail.com',
-        gameshelfId:
+        gameshelfId: [],
       }
       23: {
         id: 23,
         username: 'bowser',
         email: 'bowser@gmail.com',
+        gameshelfId: [],
       },
       25: {
         id: 25,
         username: 'princess_peach',
         email: 'princesspeach@gmail.com',
+        gameshelfId: [],
       }
     }
   },
