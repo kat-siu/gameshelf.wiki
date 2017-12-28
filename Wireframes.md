@@ -10,7 +10,7 @@
 ## All Games Index
 ![](https://github.com/kat-siu/gameshelf/blob/master/images/games_index.png)
 
-This will probably be removed as the Signed In Homepage can just be used to render all games
+The games index page will appear when clicking 'Browse' in the navbar.
 
 ## Game Review Form
 ![](https://github.com/kat-siu/gameshelf/blob/master/images/review_form.png)
