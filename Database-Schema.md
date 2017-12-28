@@ -15,7 +15,6 @@
 | `gameshelf_id` | integer        | foreign_key |
 | `title`        | string         | not null      |
 | `description`     | text       | not null      |
-| `platform`     | string       | not null      |
 | `cover_img_url`     | string       | not null |
 
 
