@@ -18,12 +18,24 @@
 | `cover_img_url`     | string       | not null |
 
 
+## `gameplaystatus`
+| column name  | data type      | details       |
+|     :---    |     :---:      |     :---     |
+| `id`           | integer        | not null, primary key, unique |
+| `game_id` | integer        | not null |
+| `user_id`        | integer         | not null |
+| `status`        | string         | not null |
+| `created_at`           | datetime        | not null   |
+| `updated_at`           | datetime        | not null    |
+
 ## `gameshelves`
 | column name  | data type      | details       |
 |     :---    |     :---:      |     :---     |
 | `id`           | integer        | not null, primary key, unique |
 | `user_id` | integer        | not null, foreign key |
 | `title`        | string         | not null |
+| `created_at`           | datetime        | not null   |
+| `updated_at`           | datetime        | not null    |
 
 ## `reviews`
 | column name  | data type      | details       |
