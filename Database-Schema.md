@@ -12,9 +12,10 @@
 | column name  | data type      | details       |
 |     :---    |     :---:      |     :---     |
 | `id`           | integer        | not null, primary key, unique |
-| `gameshelf_id` | integer        | foreign_key |
 | `title`        | string         | not null      |
+| `year`        | integer         | not null      |
 | `description`     | text       | not null      |
+| `platform`        | string         | not null      |
 | `cover_img_url`     | string       | not null |
 
 
