@@ -5,12 +5,17 @@
   * `Footer`
 
 ## Session Form
-* `SessionFormContainer`
-  * `SessionForm`
+* `LoginFormContainer`
+  * `LoginForm`
+* `SignupFormContainer`
+  * `SignupForm`
 
-## Game Show Page
+## Games
 * `GameShowContainer`
   * `GameShow`
+* `GameIndexContainer`
+  * `GameIndex`
+  * `GameIndexItem`
 
 ## Game Shelf
 * `GameIndexContainer`
