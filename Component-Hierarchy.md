@@ -10,14 +10,14 @@
 * `SignupFormContainer`
   * `SignupForm`
 
-## Games
-* `GameShowContainer`
-  * `GameShow`
-* `GameIndexContainer`
-  * `GameIndex`
-  * `GameIndexItem`
+## Game Shelves
+* `GameShelfShowContainer`
+  * `GameShelfShow`
+* `GameShelfIndexContainer`
+  * `GameShelfIndex`
+  * `GameShelfIndexItem`
 
-## Game Shelf
+## Games
 * `GameIndexContainer`
   * `GameIndex`
     * `GameIndexItem`
